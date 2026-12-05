@@ -8,8 +8,10 @@ import { join } from "node:path";
 const LIMIT = 140;
 
 // The pick: a smart scale that stops recognising you over a few pounds.
+// Revision 2: set 6 loyal years against 4 holiday pounds, let the scale "take one look",
+// and end on the two-word punch so nothing after it softens the insult.
 const ENTRY =
-  "I gained 4 pounds over Christmas and my smart scale stopped saying 'Welcome back, Dave' and asked 'Add new user?'";
+  "After 6 years of greeting me by name, my smart scale took one look at my 4 Christmas pounds and asked, 'New user?'";
 
 function gate(text: string): string {
   const line = text.replace(/\s+/g, " ").trim();
